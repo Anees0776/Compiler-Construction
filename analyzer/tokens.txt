@@ -1,0 +1,18 @@
+Line 1: OPERATOR -> :=
+Line 1: INTEGER -> 10 [Value=10]
+Line 1: PUNCTUATION -> ;
+Line 2: OPERATOR -> :=
+Line 2: INTEGER -> 20 [Value=20]
+Line 2: PUNCTUATION -> ;
+Line 3: PUNCTUATION -> ;
+Line 4: PUNCTUATION -> ;
+Line 5: PUNCTUATION -> ;
+Line 6: PUNCTUATION -> ;
+Line 7: PUNCTUATION -> ;
+Line 8: PUNCTUATION -> ;
+Line 9: PUNCTUATION -> ;
+Line 11: PUNCTUATION -> ;
+Line 12: PUNCTUATION -> ;
+Line 13: PUNCTUATION -> ;
+Line 14: PUNCTUATION -> ;
+Line 15: PUNCTUATION -> ;

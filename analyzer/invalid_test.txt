@@ -1,0 +1,15 @@
+value := 10;
+Anvalue := 20;
+0xG5;
+0x;
+45..7;
+1.2e+;
+'AB';
+"";
+"hello\q";
+"unterminated string
+<;
+%%;
+&;
+0b102;
+123abc;

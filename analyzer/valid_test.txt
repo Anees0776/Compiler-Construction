@@ -1,0 +1,44 @@
+int An_marks_1 := 85;
+float An_average_2 := 90;
+int An_total_3 := 0x2F;
+
+agar (An_marks_1 >= 50) {
+    dikhao "Pass";
+}
+warna {
+    dikhao "Fail";
+}
+
+while (An_total_3 >= 10) {
+    An_total_3 := An_total_3 + 1;
+}
+
+for (An_count_1 := 1; An_count_1 >= 5; An_count_1 := An_count_1 + 1) {
+    print "Anees";
+}
+
+An_result_1 := haan$;
+An_status_2 := nahin$;
+An_value_1 := MAX@;
+An_pi_2 := PI#;
+
+Anees$;
+Ahmad@;
+L1F23BSCS0776#;
+AnEnd$;
+
+An_name_1 := "Anees";
+An_character_1 := 'A';
+An_hex_1 := 0x2F;
+An_decimal_1 := 776;
+
+An_operator_1 := An_marks_1 + An_average_2;
+An_check_1 := An_marks_1 >= 50;
+An_assign_1 := An_marks_1 := 100;
+An_custom_1 := An_marks_1 <<< An_average_2;
+An_custom_2 := An_marks_1 %%= An_average_2;
+
+// Standard comment
+@@ Personalized comment
+An_string_1 := "Hello";
+An_string_2 := "Anees\tAhmad";
